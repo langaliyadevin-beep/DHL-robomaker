@@ -1,0 +1,11 @@
+{
+  "name": "apex-robotics-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Futuristic Robotics Manufacturing Platform with Cost Calculator, Customer Portal, MY DESK Admin, Supabase & Resend",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static build ready in root'"
+  },
+  "dependencies": {}
+}
